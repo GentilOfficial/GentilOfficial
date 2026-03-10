@@ -7,6 +7,5 @@ Hi 👋, I'm Federico, a fullstack web developer based in Italy. My passion for 
 ## 📫 Let's Connect
 
 -   Linkedln: [Federico Gentili](https://www.linkedin.com/in/federico-gentili-009531308)
--   Instagram: [@federico.gnt](https://www.instagram.com/federico.gnt)
 -   Telegram: [@federicognt](https://www.t.me/federicognt)
 
