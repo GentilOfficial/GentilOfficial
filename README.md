@@ -16,5 +16,5 @@ I'm always looking for new challenges and opportunities to learn, improve my tec
 
 ## 📫 Let's Connect
 
-- **LinkedIn:** [Federico Gentili](https://www.linkedin.com/in/federico-gentili-009531308)
+- **LinkedIn:** [Federico Gentili](https://www.linkedin.com/in/federico-gentili-it)
 - **Telegram:** [@federicognt](https://www.t.me/federicognt)
